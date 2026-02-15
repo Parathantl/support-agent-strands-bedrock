@@ -1,0 +1,25 @@
+{
+  "name": "strands-support-agent",
+  "version": "1.0.0",
+  "description": "Multi-agent customer support system built with Strands Agents TypeScript SDK",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "triage": "tsx src/test-triage.ts",
+    "billing": "tsx src/test-billing.ts",
+    "full": "tsx src/test-full.ts",
+    "stream": "tsx src/test-stream.ts"
+  },
+  "dependencies": {
+    "@strands-agents/sdk": "^0.1.2",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
